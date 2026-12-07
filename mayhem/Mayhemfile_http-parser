@@ -1,0 +1,9 @@
+project: savantenvs/nzbget
+target: http-parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/http-parser/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_http_parser
+    libfuzzer: true
+    timeout: 10

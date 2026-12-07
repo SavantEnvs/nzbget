@@ -1,0 +1,9 @@
+project: savantenvs/nzbget
+target: rpc-params
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rpc-params/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_rpc_params
+    libfuzzer: true
+    timeout: 10

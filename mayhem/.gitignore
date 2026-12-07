@@ -1,0 +1,4 @@
+build-fuzz/
+build-tests/
+bin/
+build-par2-src/

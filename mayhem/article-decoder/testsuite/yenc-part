@@ -1,0 +1,5 @@
+=ybegin part=1 line=128 size=12 name=multi.bin
+=ypart begin=1 end=6
+˜¤Œ‘
+=yend size=6 part=1 pcrc32=a30bff0d
+.

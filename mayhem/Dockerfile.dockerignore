@@ -1,0 +1,5 @@
+# Build-context pruning for mayhem/Dockerfile: keep the full source + .git, drop local build output.
+mayhem/build-fuzz/
+mayhem/build-tests/
+mayhem/build-par2-src/
+mayhem/bin/

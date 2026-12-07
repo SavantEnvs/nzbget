@@ -1,0 +1,9 @@
+project: savantenvs/nzbget
+target: nzbfile
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/nzbfile/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_nzbfile
+    libfuzzer: true
+    timeout: 10

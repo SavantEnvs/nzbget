@@ -1,0 +1,9 @@
+project: savantenvs/nzbget
+target: rarvolume
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rarvolume/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_rarvolume
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/nzbget
+target: decoder
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/decoder/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_decoder
+    libfuzzer: true
+    timeout: 10

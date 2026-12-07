@@ -1,0 +1,5 @@
+ÿHTTP/1.0 302 Found
+Location: /next
+Connection: close
+
+body until close
